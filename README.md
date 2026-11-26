@@ -1,5 +1,6 @@
 # legendary-telegram
 - take risk #1
+- tu fais le projet - sport ensemble
 - phonecall user_id grievous_situation_degree description place lat lon
 - real-time-posting user_id title content
 - take risk : financial risk, social. media reputation, personal relation
